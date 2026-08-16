@@ -51,8 +51,8 @@ WINDOW_MINUTES = 75
 
 SENT_EVENTS_FILE = "sent_events.json"
 
-TELEGRAM_TOKEN = os.environ.get("TELEGRAM_TOKEN")
-TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID")
+TELEGRAM_TOKEN = os.environ.get("7812172781:AAGPN23oZqCV4br2C_WQYWDQswHSLvqrKhc")
+TELEGRAM_CHAT_ID = os.environ.get("7035839910")
 
 
 # ============================================================
