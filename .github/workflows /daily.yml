@@ -1,6 +1,10 @@
-name: TEST Forex Factory Alert
+name: Forex Factory High Impact Alert
 
 on:
+  push:
+    branches:
+      - main
+
   schedule:
     - cron: '*/15 * * * *'
       timezone: 'Asia/Kolkata'
